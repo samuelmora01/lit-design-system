@@ -1,14 +1,20 @@
 import { LitElement, html } from "lit";
-import { customElement } from "lit/decorators.js";
+import { customElement, property } from "lit/decorators.js";
+import { showcaseStyles } from "./showcase.css.ts";
 
 @customElement("ds-showcase")
 export class Showcase extends LitElement{
+
+    @property()
+    heading = "Lit Design System";
+
+    static styles = showcaseStyles;
 
     render(){
 
         return html`
 
-            <h1>Lit Design System</h1>
+            <h1>${this.heading}</h1>
 
             <slot></slot>
 
@@ -16,4 +22,10 @@ export class Showcase extends LitElement{
 
     }
 
+}
+
+declare global {
+  interface HTMLElementTagNameMap {
+    "ds-showcase": Showcase;
+  }
 }
