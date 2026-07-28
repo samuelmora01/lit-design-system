@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>project-test</title>
+    <link rel="stylesheet" href="./src/index.css" />
+    <script type="module" src="/src/my-element.ts"></script>
+  </head>
+  <body>
+<main>
+
+    <h1>Lit Design System</h1>
+
+    <section>
+
+        <h2>Buttons</h2>
+
+        <div class="demo">
+
+            <ds-button variant="primary">
+                Guardar
+            </ds-button>
+
+            <ds-button variant="secondary">
+                Editar
+            </ds-button>
+
+            <ds-button variant="danger">
+                Eliminar
+            </ds-button>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Badges</h2>
+
+        <div class="demo">
+
+            <ds-badge variant="success">
+                Activo
+            </ds-badge>
+
+            <ds-badge variant="warning">
+                Pendiente
+            </ds-badge>
+
+            <ds-badge variant="info">
+                Nuevo
+            </ds-badge>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Input</h2>
+
+        <ds-input placeholder="Buscar..."></ds-input>
+
+    </section>
+
+    <section>
+
+        <h2>Search Bar</h2>
+
+        <ds-search-bar></ds-search-bar>
+
+    </section>
+
+    <section>
+
+        <h2>Card</h2>
+
+        <ds-card>
+
+            <h3 slot="header">
+                Carlos Mora
+            </h3>
+
+            Frontend Developer especializado en Lit.
+
+            <ds-button
+                slot="footer"
+                variant="primary">
+
+                Editar
+
+            </ds-button>
+
+        </ds-card>
+
+    </section>
+
+</main>
+  </body>
+</html>
